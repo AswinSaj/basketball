@@ -1,0 +1,6 @@
+{
+  "name": "Slam Dunk 3D Basketball Hero",
+  "description": "A high-performance product hero website featuring a 3D R3F basketball model, GSAP transitions, and Framer Motion interactions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
